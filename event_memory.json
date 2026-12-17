@@ -2209,6 +2209,43 @@
           "source": "https://t.me/web3nabu/2228"
         }
       ]
+    },
+    {
+      "event_id": "event-1797539295",
+      "project": "بایننس",
+      "category": "ANNOUNCEMENT",
+      "event": "پادکست و لایو درباره ایجنت‌ها به همراه قرعه‌کشی",
+      "status": "ACTIVE",
+      "first_seen": "2026-12-17T20:28:15.725692+00:00",
+      "last_updated": "2026-12-17T20:28:15.725692+00:00",
+      "deadline": "unknown",
+      "cost": "unknown",
+      "network": "unknown",
+      "contract_address": "unknown",
+      "wallet_required": "UNKNOWN",
+      "financial_action": false,
+      "eligibility": "unknown",
+      "reward": "unknown",
+      "requirements": [],
+      "unknowns": [
+        "جزئیات نحوه شرکت در قرعه‌کشی",
+        "نوع و مقدار پاداش",
+        "زمان دقیق برگزاری پادکست"
+      ],
+      "risk_notes": [
+        "اعتبار لینک‌ها و حساب کاربری باید قبل از هرگونه تعامل بررسی شود."
+      ],
+      "source_links": [
+        "https://t.me/web3nabu/2268"
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-17T20:28:15.725692+00:00",
+          "type": "FIRST_SEEN",
+          "summary": "برگزاری یک پادکست زنده درباره ایجنت‌ها با یکی از اعضای کامیونیتی بایننس که به همراه یک قرعه‌کشی است.",
+          "source": "https://t.me/web3nabu/2268"
+        }
+      ]
     }
   ]
 }
