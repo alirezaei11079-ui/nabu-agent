@@ -2319,6 +2319,42 @@
           "source": "https://t.me/web3nabu/2268"
         }
       ]
+    },
+    {
+      "event_id": "event-1797673588",
+      "project": "Ingi",
+      "category": "OTHER",
+      "event": "آموزش ساخت ویدیو با هوش مصنوعی",
+      "status": "ACTIVE",
+      "first_seen": "2026-12-19T09:46:28.295818+00:00",
+      "last_updated": "2026-12-19T09:46:28.295818+00:00",
+      "deadline": "unknown",
+      "cost": "unknown",
+      "network": "unknown",
+      "contract_address": "unknown",
+      "wallet_required": "UNKNOWN",
+      "financial_action": false,
+      "eligibility": "unknown",
+      "reward": "unknown",
+      "requirements": [],
+      "unknowns": [
+        "نام دقیق ابزار یا پلتفرم استفاده شده در متن ذکر نشده است",
+        "شبکه، هزینه و شرایط استفاده نامشخص است"
+      ],
+      "risk_notes": [
+        "قبل از استفاده از لینک‌ها یا ابزارهای معرفی شده، از امنیت آن‌ها اطمینان حاصل کنید"
+      ],
+      "source_links": [
+        "https://x.com/nabushhh/status/2134177191764086853"
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-19T09:46:28.295818+00:00",
+          "type": "FIRST_SEEN",
+          "summary": "کاربر یک ویدیو یا آموزش ده دقیقه‌ای درباره نحوه استفاده از ابزار هوش مصنوعی برای ساخت خوانندگی سام التمن منتشر کرده است.",
+          "source": "https://x.com/nabushhh/status/2134177191764086853"
+        }
+      ]
     }
   ]
 }
